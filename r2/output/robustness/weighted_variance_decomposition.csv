@@ -1,0 +1,13 @@
+type,component,marginal_r2
+Unweighted,mu,0.327
+Weighted,mu,0.7803
+Unweighted,alpha,0.062
+Weighted,alpha,0.0475
+Unweighted,kappa,0.0268
+Weighted,kappa,0.0006
+Unweighted,beta,0.3655
+Weighted,beta,0.1554
+Unweighted,gamma,0.0733
+Weighted,gamma,0.0085
+Unweighted,total,0.8546
+Weighted,total,0.9923

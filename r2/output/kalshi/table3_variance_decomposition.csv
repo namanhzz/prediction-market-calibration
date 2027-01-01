@@ -1,0 +1,7 @@
+component,marginal_r2,cumulative_r2
+mu,0.327,0.327
+alpha,0.062,0.389
+kappa,0.0268,0.4158
+beta,0.3655,0.7813
+gamma,0.0733,0.8546
+residual,0.1454,1.0

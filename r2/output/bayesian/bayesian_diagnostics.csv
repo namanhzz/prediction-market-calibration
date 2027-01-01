@@ -1,0 +1,2 @@
+max_rhat,min_ess_bulk,divergences,n_draws,n_cells,se_source
+1.0013,3771.0,0,16000,216,event_clustered

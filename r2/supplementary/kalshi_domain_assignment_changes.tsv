@@ -1,0 +1,123 @@
+prefix	old_domain	new_domain	new_category	new_subcategory	snapshot_events	snapshot_markets	eligible_events	eligible_markets	eligible_trades	eligible_quantity	example_title
+APPLECAR	Politics	Science/Tech	Technology	Apple Products	1	1	1	1	96	5362	Will Apple announce a car by Dec 31, 2024?
+APPLEPORT	Entertainment	Science/Tech	Technology	Apple Products	2	2	0	0	0	0	Will Apple announce a portless phone by Dec 31, 2025?
+ARGINFLATIONM	Sports	Finance	Economic Indicators	Argentina Inflation	10	44	9	15	359	27603	Argentina inflation in Jun 2024 above 275?
+BIGTECHLAYOFF	Politics	Finance	Economic Indicators	Tech Layoffs	1	9	1	9	1511	84618	Big tech layoffs at Alphabet
+BRAINARD	Weather	Politics	Administration	Confirmation	1	1	1	1	61	4736	Will Lael Brainard get confirmed by April 30, 2022
+CAPGAIN	Sports	Finance	Tax Policy	Capital Gains Tax	5	5	3	3	668	54505	Will the **capital gains tax** rise before December 29, 2021?
+EARTHQUAKE	Entertainment	Weather	Natural Disasters	Earthquakes	1	2	1	2	478	22925	8.0 earthquake in 2024?
+ECB	Politics	Finance	Central Banks	Decisions	8	31	6	11	199	19245	Will the European Central Bank set rates above 2.99% at their meeting on Dec 12, 2024?
+ECLIPSECOVER	Politics	Weather	Cloud Cover	Solar Eclipse	1	8	1	8	358	27322	Solar Eclipse in Indianapolis blocked by clouds?
+ECONPATH	Politics	Finance	Economic Indicators	Economic Outlook	2	8	2	7	988	106670	What will the economy look like in December?
+FEDDECISION	Politics	Finance	Fed	Decisions	14	70	13	33	14220	5003997	Will the Federal Reserve Cut rates by >25bps at their September 2024 meeting?
+FEMALECEO	Politics	Finance	Other Finance	Corporate Leadership	1	3	1	1	26	2213	More Female CEOs in Fortune 500?
+GMECEOCHANGE	Politics	Finance	Other Finance	Corporate Leadership	1	1	1	1	80	3697	New GME CEO in 2024?
+GOOGLECEOCHANGE	Politics	Finance	Other Finance	Corporate Leadership	1	1	1	1	407	63962	Sundar Pichai leaves Google in 2024?
+HURTB	Entertainment	Weather	Hurricanes	Tampa	2	10	2	6	3084	179672	Will a 74 mph hurricane or stronger hit Tampa this year?
+KX3RDPARTY	Entertainment	Politics	Elections	Party Results	1	1	1	1	657	140352	Will third party candidates receive more than 2% of the popular vote?
+KXABORTION	Entertainment	Politics	Administration	Executive Action	1	1	1	1	1899	216394	Will Trump take an executive action about abortion before May 1, 2025?
+KXARGINFLATIONM	Sports	Finance	Economic Indicators	Argentina Inflation	9	31	5	11	448	65516	Argentina inflation in Dec 2024 above 125?
+KXBETHER	Crypto	Entertainment	Awards	BET	1	9	1	2	35	1088	BET Her winner at BETs?
+KXBIRTHRIGHT	Entertainment	Politics	Administration	Executive Action	1	1	1	1	2518	224460	Will Trump issue an executive order or sign a bill about birthright citizenship before May 1, 2025?
+KXBOJDECISION	Politics	Finance	Central Banks	Decisions	1	7	1	2	65	14518	Will the BOJ No change rates by 0bps at their March 2025 meeting?
+KXBTCMAX100INAUG	Politics	Crypto	Bitcoin	Price Threshold	1	1	1	1	174	11346	Will Bitcoin hit $100k before Trump's inauguration?
+KXBUNDESLIGASPREAD	Finance	Sports	Soccer	Spreads	15	60	5	7	77	2409	Mainz wins by over 2.5 goals?
+KXCANADAPARTY	Entertainment	Politics	Elections	Party Results	1	6	1	2	3410	427551	Will the Liberal party win the most seats in the 2025 Canadian House of Commons election?
+KXCARDFEECHASESAPH	Politics	Finance	Other Finance	Credit Card Fees	1	1	1	1	13	813	Will an increase in the Chase Sapphire Reserve annual fee be announced this year?
+KXCBDECISIONCANADA	Politics	Finance	Central Banks	Decisions	10	50	1	2	407	20306	Will Bank of Canada Hike rates by 0bps at their December 2025 meeting?
+KXDEPORTATION	Entertainment	Politics	Administration	Executive Action	1	1	1	1	814	71930	Will Trump take an executive action regarding deportation before May 1, 2025?
+KXEARTHQUAKE	Entertainment	Weather	Natural Disasters	Earthquakes	6	6	5	5	2688	177128	8.0 earthquake in 2025?
+KXEARTHQUAKEM7	Entertainment	Weather	Natural Disasters	Earthquakes	5	5	5	5	4595	163087	7.0 earthquake in Aug 2025?
+KXECB	Politics	Finance	Central Banks	Decisions	1	3	1	2	58	6798	Will the European Central Bank set rates above 2.00% at their meeting on Sep 11, 2025?
+KXECBMENTION	Politics	Finance	Central Banks	Communications	1	20	1	17	284	6275	What will Christine Lagarde say during ECB Governing Council Press Conference on October 30th?
+KXECONPATH	Politics	Finance	Economic Indicators	Economic Outlook	1	4	0	0	0	0	State of the economy at the end of 2025?
+KXEMMYVSPECIAL	Politics	Entertainment	Awards	Emmys	1	6	1	4	339	20315	Will SNL50: The Anniversary Special win VARIETY SPECIAL (LIVE) at the Emmy Awards?
+KXESPYRECORD	Politics	Entertainment	Awards	ESPYS	1	5	1	2	277	15242	Best Record-Breaking Performance winner at the ESPYS?
+KXFEATURETYLERTHECREATOR	Politics	Entertainment	Music	Featured Artists	1	16	1	7	132	3280	Who will feature on DON'T TAP THE GLASS?
+KXFEDDECISION	Politics	Finance	Fed	Decisions	26	130	8	28	238422	140933677	Will the Federal Reserve Hike rates by 0bps at their September 2025 meeting?
+KXGAMEAWARDSBA	Sports	Entertainment	Awards	Game Awards	2	11	1	2	802	73311	2024 Best Adaptation?
+KXGAMEAWARDSBAD	Sports	Entertainment	Awards	Game Awards	2	11	1	5	983	94428	2024 Best Art Direction?
+KXGAMEAWARDSBEA	Sports	Entertainment	Awards	Game Awards	2	13	1	3	112	10626	2024 Best Esports Athlete?
+KXGAMEAWARDSBET	Sports	Entertainment	Awards	Game Awards	2	11	1	3	244	21747	2024 Best Esports Team?
+KXGAMEAWARDSBGD	Sports	Entertainment	Awards	Game Awards	2	12	1	6	448	35883	2024 Best Game Direction?
+KXGAMEAWARDSBIG	Sports	Entertainment	Awards	Game Awards	2	12	1	3	197	26957	2024 Best Independent Game?
+KXGAMEAWARDSBN	Sports	Entertainment	Awards	Game Awards	2	11	1	5	292	22977	2024 Best Narrative?
+KXGAMEAWARDSBP	Sports	Entertainment	Awards	Game Awards	2	12	1	3	120	7602	2024 Best Performance?
+KXGAMEAWARDSBSM	Sports	Entertainment	Awards	Game Awards	2	15	1	3	197	14891	2025 Best Score and Music?
+KXGERMANYPARTY	Entertainment	Politics	Elections	Party Results	1	6	1	3	826	172931	Will the AfD party win the most seats in the 2025 German Bundestag election?
+KXGMECEOCHANGE	Politics	Finance	Other Finance	Corporate Leadership	1	1	0	0	0	0	Will Ryan Cohen leave Gamestop?
+KXGOOGLECEOCHANGE	Politics	Finance	Other Finance	Corporate Leadership	1	1	0	0	0	0	Sundar Pichai leaves Google in 2025?
+KXHEGSETHVISITCA	Crypto	Politics	Administration	Official Visit	1	1	1	1	61	1427	Will Pete Hegseth visit California before Jul 1, 2025?
+KXIMALITTLECRAZY	Politics	Entertainment	Spotify	Song Streams	1	16	1	2	36	1171	I’m A Little Crazy streams on Jun 20, 2025?
+KXIRELANDPARTY	Entertainment	Politics	Elections	Party Results	1	8	1	3	2867	788926	Will the Fianna Fáil party win the most seats in the 2025 Canadian House of Commons election?
+KXLALIGASPREAD	Finance	Sports	Soccer	Spreads	11	44	3	3	167	7502	Real Madrid wins by over 1.5 goals?
+KXMANTISFREETHROW	Crypto	Entertainment	Social Media	Mantis Challenge	1	32	1	16	4772	586290	How long will it take for Young Mantis to hit X free throws in a row?
+KXMANTISFREETHROWS	Crypto	Entertainment	Social Media	Mantis Challenge	1	19	1	15	977	51594	How long will it take for Young Mantis to hit 100 free throws in a row?
+KXMCMETALGEARSOLIDDELTASNAKEEATER	Crypto	Entertainment	Video Games	Metacritic	1	6	1	6	144	6616	Metal Gear Solid Delta: Snake Eater Metacritic score?
+KXMUSKDOGE	Crypto	Politics	Administration	Government Efficiency	1	6	1	4	24491	1371548	Will Elon Musk leave the DOGE before May 1, 2025?
+KXMUSKPACKAGEVOTE	Politics	Finance	Other Finance	Musk Compensation Vote	1	1	1	1	7173	1482515	Will Tesla shareholders approve Elon Musk's new compensation package at the next annual shareholder meeting?
+KXMWCOMEBACKASAREDNECK	Politics	Entertainment	Spotify	Song Streams	1	21	1	3	39	741	Come Back as a Redneck (feat. HARDY) streams on Jun 20, 2025?
+KXMWEYESARECLOSED	Politics	Entertainment	Spotify	Song Streams	1	32	0	0	0	0	Eyes Are Closed streams on Jun 20, 2025?
+KXNCAABSEC	Politics	Sports	NCAA	SEC Tournament	4	52	4	28	2728	269831	Will Alabama qualify for Championship?
+KXNCAAMSEC	Politics	Sports	NCAA	SEC Tournament	1	16	1	10	3789	217846	Will the Florida win the SEC Men's Basketball Tournament?
+KXNEWPOPECONTINENT	Politics	World Events	Religion	Next Pope	1	6	1	5	1297	64880	What continent was the next Pope be born in?
+KXNEWPOPECOUNTRY	Politics	World Events	Religion	Next Pope	1	9	1	6	689	45094	What country was the next Pope be born in?
+KXNEWTAYLOR	Sports	Entertainment	Music	Taylor Swift Album	3	3	1	1	708	33712	Will Reputation (Taylor's Version) be announced this year?
+KXNOBELECON	Politics	World Events	Awards	Nobel Prize	1	20	1	1	20	2206	Nobel Prize in Economic Sciences winner?
+KXNORWAYPARTY	Entertainment	Politics	Elections	Party Results	1	10	1	3	1241	112515	Will the Labour party win the most seats in the 2025 Norwegian parliamentary election?
+KXPCECORE	Politics	Finance	Economic Indicators	Core PCE	25	121	10	32	2948	423187	Will the rate of core PCE inflation be above 0.2% in August 2025?
+KXRAINNOSB	Sports	Weather	Rain	New Orleans	1	1	1	1	5567	534850	Will it rain in New Orleans on Super Bowl Sunday?
+KXRATECUTCOUNT	Politics	Finance	Fed	Rate Cut Count	2	36	1	2	16457	4278393	Will the Fed cut rates 3 times?
+KXRATECUTE	Politics	Finance	Fed	Rate Cut	1	1	1	1	1474	385805	Will the Federal Reserve cut rates by November 07, 2024?
+KXRBADECISION	Politics	Finance	Central Banks	Decisions	1	7	1	2	29	3288	Will the RBA Cut rates by 25bps at their April 2025 meeting?
+KXRECNCBILL	Politics	Finance	Other Finance	Reconciliation Bill	1	9	1	8	3627	494896	Will a budget reconciliation bill becomes law before Jul 5, 2025?
+KXRECSSNBER	Politics	Finance	Economic Indicators	Recession	1	1	0	0	0	0	Will there be a recession in 2026?
+KXRELEASECPI	Politics	Finance	Economic Indicators	CPI Release	1	1	1	1	245	25421	Will Bureau of Labor Statistics (BLS) announce that it will not publish any official Consumer Price Index for October 2025 in 2025?
+KXRTF1	Sports	Entertainment	Movies	Rotten Tomatoes	1	12	1	10	3793	261599	F1 Rotten Tomatoes score?
+KXRTHOWTOTRAINYOURDRAGON	Weather	Entertainment	Movies	Rotten Tomatoes	1	9	1	9	4702	543458	How to Train Your Dragon Rotten Tomatoes score?
+KXRTMINECRAFT	Politics	Entertainment	Movies	Minecraft	1	23	1	21	15800	1298626	A Minecraft Movie Rotten Tomatoes score?
+KXRTSNOWWHITE	Weather	Entertainment	Movies	Snow White	1	16	1	15	15573	1354333	Disney's Snow White Rotten Tomatoes score?
+KXSBADS	Sports	Entertainment	Super Bowl	Ads	1	17	1	17	65423	4901348	Will State Farm run a Super Bowl ad in 2025?
+KXSBPERFORM	Sports	Entertainment	Super Bowl	Performers	1	14	1	14	21080	1325147	Will Mustard join Kendrick at the Super Bowl half-time show?
+KXSBSETLISTS	Sports	Entertainment	Super Bowl	Setlists	2	35	1	13	21373	1155199	Will any performer sing Not Like Us at the Super Bowl?
+KXSCOURT	Entertainment	Politics	Administration	Confirmation	1	34	0	0	0	0	Will Amul Tharpar become the next Justice on the Supreme Court?
+KXSPOTIFYSONGSBANNEDFROMNO	Sports	Entertainment	Spotify	Song Streams	1	6	1	2	14	636	Banned From NO (with Nicki Minaj) - Remix streams on Jun 20, 2025?
+KXSPOTIFYSONGSBLOODLINE	Sports	Entertainment	Spotify	Song Streams	1	13	1	2	16	1916	Bloodline (with Jelly Roll) streams by May 30, 2025?
+KXSPOTIFYSONGSBOYCRAZY	Sports	Entertainment	Spotify	Song Streams	1	13	1	1	27	687	BOY CRAZY streams by May 23, 2025?
+KXSPOTIFYSONGSHALFTHEPLOT	Sports	Entertainment	Spotify	Song Streams	1	12	1	1	10	573	Half The Plot streams on Jun 20, 2025?
+KXSPOTIFYSONGSMRELECTRICBLUE	Politics	Entertainment	Spotify	Song Streams	1	10	1	3	56	2653	Mr Electric Blue streams on Jun 27, 2025?
+KXSPOTIFYSONGSWKNDOECHIIREMIX	Politics	Entertainment	Spotify	Song Streams	1	11	1	1	6	2455	TIMELESS (REMIX) streams on May 16, 2025?
+KXTARIFFRATECA	Politics	Finance	Trade Policy	Tariff Rate	1	1	1	1	374	14023	What will the U.S. tariff rate on Canada be on Aug 1, 2025?
+KXTECHLAYOFF	Politics	Finance	Economic Indicators	Tech Layoffs	12	12	11	11	3121	188291	Tech layoffs up in Oct 2024?
+KXTOPALBUMRECORDAMITHEDRAMA	Politics	Entertainment	Music	Top Album	1	5	1	3	175	8396	How many straight weeks will AM I THE DRAMA? be #1?
+KXTOPALBUMRECORDGNX	Politics	Entertainment	Music	Top Album	1	3	1	3	1405	139606	How long will GNX be #1?
+KXTOPALBUMRECORDGNXS	Politics	Entertainment	Music	Top Album	1	10	1	4	1252	214042	How long will GNX be #1?
+KXTOPALBUMRECORDMBF	Politics	Entertainment	Music	Top Album	1	8	1	3	113	11484	How many straight weeks will Man's Best Friend be #1?
+KXTOPALBUMRECORDMWITP	Politics	Entertainment	Music	Top Album	1	10	1	9	548	20588	How long will I'm The Problem be #1?
+KXTOPALBUMRECORDTLOASG	Politics	Entertainment	Music	Top Album	1	13	1	5	287	16389	How many straight weeks will The Life of a Showgirl be #1?
+KXTOPALBUMTYLERTHECREATOR	Politics	Entertainment	Music	Top Album	1	1	1	1	399	14537	Tyler, The Creator has a #1 album in 2025?
+KXTOPSONGRECORDGOLDEN	Politics	Entertainment	Music	Top Song	1	7	1	5	73	2032	How long will Golden be #1?
+KXTOPSONGRECORDLUTHER	Politics	Entertainment	Music	Top Song	1	8	1	3	67	4794	How long will luther (with sza) be #1?
+KXTOPSONGRECORDMANCHILD	Politics	Entertainment	Music	Top Song	1	10	1	2	83	4559	How long will Manchild be #1?
+KXTOPSONGRECORDORDINARY	Politics	Entertainment	Music	Top Song	1	6	1	4	561	58435	How long will Ordinary be #1?
+KXTRANSSPORTS	Entertainment	Politics	Administration	Executive Action	1	1	1	1	1727	148480	Will Trump sign an executive order or a bill about transgender athletes in his first 100 days?
+KXTRUMPGAZA	Sports	Politics	International Relations	Gaza	1	1	1	1	132	6217	Will Donald Trump visit Gaza before Oct 19, 2025?
+KXTRUMPSBA	Sports	Politics	Administration	Small Business Administration	1	3	1	2	171	21586	Will Trump's Administrator of the Small Business Administration be Mike Lindell?
+KXUECLGAME	Politics	Sports	Soccer	UEFA Conference League	35	105	18	54	3237	244949	Rayo Vallecano vs KKS Lech Poznan Winner?
+KXVENICEFILMFESTIVALSPECIALJURY	Politics	Entertainment	Awards	Venice Film Festival	1	22	1	6	93	2977	Will The Voice of Hind Rajab win Special Jury Prize at 2025 Venice Film Festival?
+NEWTAYLOR	Sports	Entertainment	Music	Taylor Swift Album	3	3	3	3	1180	76487	Will Reputation be announced this year?
+PCECORE	Politics	Finance	Economic Indicators	Core PCE	3	24	2	2	22	2074	Will the rate of core PCE inflation be above 0.1% in November 2022?
+RATECUT	Politics	Finance	Fed	Rate Cut	11	11	10	10	15246	7786103	Will the Federal Reserve cut rates before September 19, 2024?
+RATECUTCOUNT	Politics	Finance	Fed	Rate Cut Count	1	15	1	12	16875	4046914	Will the Fed cut rates 3 times?
+RATECUTS	Politics	Finance	Fed	Rate Cut Count	1	15	0	0	0	0	Will the Fed cut rates 9 times?
+RECSS	Politics	Finance	Economic Indicators	Recession	1	1	1	1	3286	453092	Will a **recession** start by Q2 2022?
+RECSSNBER	Politics	Finance	Economic Indicators	Recession	4	4	3	3	2514	580308	Will there be a recession in 2025?
+RTTHERINGSOFPOWER	Politics	Entertainment	Movies	Rotten Tomatoes	1	6	1	6	214	24998	The Lord of the Rings: The Rings of Power Season 2 Rotten Tomatoes score?
+SCOURT	Entertainment	Politics	Administration	Confirmation	1	5	1	3	750	214694	Will Ketanji Brown Jackson become the next Justice on the Supreme Court?
+TECHLAYOFF	Politics	Finance	Economic Indicators	Tech Layoffs	15	15	14	14	589	31539	Will tech layoffs be greater than 1.0 in Jan 2024?
+TOPALBUMRECORD	Politics	Entertainment	Music	Top Album	1	11	1	11	1796	147480	How long will The Tortured Poets Department be #1?
+TOPALBUMRECORDY	Politics	Entertainment	Music	Top Album	1	15	1	15	1703	244423	How long will The Tortured Poets Department be #1?
+TOPSONGRECORD	Politics	Entertainment	Music	Top Song	1	5	1	3	215	19835	How long will Not Like Us by Kendrick Lamar be #1?
+TOPSONGRECORDIHSH	Politics	Entertainment	Music	Top Song	1	6	1	5	307	20376	How long will I Had Some Help by Post Malone & Morgan Wallen be #1?
+TOPSONGRECORDPPP	Politics	Entertainment	Music	Top Song	1	6	1	4	301	22653	How long will Please Please Please be #1?
+WRECSS	Politics	Finance	Economic Indicators	Recession	1	5	1	1	350	22214	Which countries will have recessions?

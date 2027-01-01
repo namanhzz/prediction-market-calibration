@@ -1,0 +1,11 @@
+metric,value
+observed_r2,0.8546
+adjusted_r2,0.783
+n_params,72.0
+perm_null_mean_r2,0.3295
+perm_null_p95_r2,0.4052
+perm_null_max_r2,0.5308
+perm_p_value,0.0002
+kfold_cv_r2,0.6624
+n_perm,5000.0
+n_folds,10.0

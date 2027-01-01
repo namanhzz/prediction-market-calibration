@@ -1,0 +1,5 @@
+check,sse,r2
+leave_one_cell_out,3.354185,0.672959
+leave_domain_out,11.593437,-0.130386
+leave_time_bin_out,11.982948,-0.168364
+leave_size_bin_out,12.690523,-0.237354

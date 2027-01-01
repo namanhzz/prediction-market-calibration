@@ -1,0 +1,8 @@
+domain,n_cells,within,coverage
+ALL,216,215,99.5
+Sports,36,36,100.0
+Crypto,36,36,100.0
+Politics,36,35,97.2
+Finance,36,36,100.0
+Weather,36,36,100.0
+Entertainment,36,36,100.0

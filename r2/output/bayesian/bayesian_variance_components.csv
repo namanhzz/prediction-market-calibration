@@ -1,0 +1,6 @@
+component,mean_share,ci_lo,ci_hi
+mu,0.2267,0.1343,0.3417
+alpha,0.0411,0.0155,0.0764
+beta,0.179,0.0992,0.2803
+delta_size,0.0317,0.0041,0.0759
+total_explained,0.4786,0.3264,0.6604

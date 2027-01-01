@@ -1,0 +1,4 @@
+metric,value
+gamma_without_ts,0.0733
+gamma_with_ts,0.0733
+ts_marginal,0.0301

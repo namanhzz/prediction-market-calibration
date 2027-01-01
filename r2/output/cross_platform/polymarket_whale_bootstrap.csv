@@ -1,0 +1,5 @@
+domain,obs_delta,ci_2_5,ci_97_5,significant
+Sports,0.1101,-0.1178,0.3157,no
+Crypto,0.0809,-0.1116,0.261,no
+Politics,0.2809,0.0257,0.5418,YES
+Finance,0.7385,0.2111,1.2983,YES

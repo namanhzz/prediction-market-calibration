@@ -1,0 +1,7 @@
+domain,ECE,mean_abs_slope_dev,rank_by_ECE,rank_by_slope
+Sports,0.0075,0.1187,5,4
+Crypto,0.0073,0.1173,6,5
+Politics,0.1208,0.245,1,1
+Finance,0.0379,0.181,2,3
+Weather,0.0141,0.1816,4,2
+Entertainment,0.031,0.0926,3,6

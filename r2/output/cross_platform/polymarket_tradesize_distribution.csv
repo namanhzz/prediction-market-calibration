@@ -1,0 +1,5 @@
+platform,domain,n_trades,median_size,p90_size,p99_size,mean_size,frac_vol_from_large
+Polymarket,Crypto,103891101,10.0,95.5,1000.0,67.2,0.7655
+Polymarket,Finance,3281184,30.0,480.0,5390.0,332.6,0.9402
+Polymarket,Politics,27381694,43.5,558.3,5724.5,402.0,0.9532
+Polymarket,Sports,20415852,23.0,383.3,5000.0,317.5,0.9406

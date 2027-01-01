@@ -1,0 +1,7 @@
+test,F_statistic,df_num,df_den,p_value
+domain_alpha,12.29,5,144,6.22e-10
+size_kappa,8.86,3,144,1.99e-05
+domain_time_beta,9.05,40,144,1.74e-23
+domain_size_gamma,4.84,15,144,1.47e-07
+whale_effect_Politics,0.3999,0,0,"[0.1165, 0.6578]"
+whale_effect_Sports,0.0695,0,0,"[-0.0805, 0.2623]"

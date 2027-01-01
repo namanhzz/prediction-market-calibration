@@ -1,0 +1,3 @@
+platform,domain,n_trades,median_size,frac_vol_from_large
+Kalshi,Politics,3670196,44.0,0.9393
+Polymarket,Politics,22586313,50.0,0.9535

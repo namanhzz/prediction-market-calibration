@@ -1,0 +1,4 @@
+platform,domain,method,n_clusters,mean_diff,ci_lo,ci_hi,sig,observed_contrast,single_slope,large_slope,n_draws,valid_draws
+Polymarket,Politics,market_clustered,10668,0.2098,-0.311,1.1222,no,0.1816577912005577,1.2114163990010403,1.393074190201598,5000,5000
+Polymarket,Sports,market_clustered,16401,-0.1001,-0.2844,0.0828,no,-0.09435641770695868,1.142396892291297,1.0480404745843384,5000,5000
+Polymarket,Crypto,market_clustered,67907,0.0604,-0.0208,0.1385,no,0.06058593741932605,1.007629924769466,1.068215862188792,5000,5000

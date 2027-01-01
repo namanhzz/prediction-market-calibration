@@ -1,0 +1,92 @@
+{
+  "inputs_sha256": {
+    "revision/cell_clustered_se.csv": "4670e4867e5e0ec8e41eece2e70034611a5335b7f96d6031e3dbcebb7a8c4f59",
+    "kalshi/calibration_matrix.csv": "aa89588649727f8b4058c295f3d6914569422fac7fbad07e199e2899c912c896"
+  },
+  "runner_sha256": "cb4e5ec562ea631a508966ac90f44ff90edd4baac8977d67698ee6f1cdb4669f",
+  "outputs_sha256": {
+    "bayesian_beta_matrix.csv": "f8ed29407b7a5e5fc2a15f5850900566e5fd6df6802eb2740bcd46377720792b",
+    "bayesian_delta.csv": "041c84d064762d047a4e17deccc21e7fec307219b9d3a85f23f5975b0587cc66",
+    "bayesian_diagnostics.csv": "538471df3e48791e0b5a38eefe4193276dd777a8fa210031e252ddf3792c9d7b",
+    "bayesian_domain_intercepts.csv": "479531e2466b8caa26e1b6190319f03eabc288818dd781062026a137f5db675b",
+    "bayesian_hyperparams.csv": "e83dd776748f10faea4e61807ae9371e4f0ddcfd3406367a83b5a80e92c41d51",
+    "bayesian_ppc_coverage.csv": "a07abca66a3657762499891c9ee60e6c019e9a5ecee2694f5f4faf210f77316a",
+    "bayesian_variance_components.csv": "18c0537bbde1cba1e92002931913cd69fb8f83bf6e92b32003930eb046136e04",
+    "posterior_predictive_cells.csv": "df1089891098520ece38905156b67bd5024c19b5d9306cbaa9bfabb5658463f2"
+  },
+  "packages": {
+    "jax": "0.10.2",
+    "jaxlib": "0.10.2",
+    "numpyro": "0.21.0",
+    "arviz": "1.2.0",
+    "numpy": "2.5.0",
+    "scipy": "1.18.0"
+  },
+  "python": "3.14.5",
+  "settings": {
+    "warmup": 3000,
+    "draws_per_chain": 4000,
+    "chains": 4,
+    "seed": 42,
+    "target_accept": 0.999,
+    "max_tree_depth": 12,
+    "dtype": "float64"
+  },
+  "diagnostics": {
+    "max_rhat": 1.0013,
+    "min_ess_bulk": 3771.0,
+    "divergences": 0,
+    "n_draws": 16000,
+    "n_cells": 216,
+    "se_source": "event_clustered"
+  },
+  "coverage": {
+    "ALL": {
+      "n_cells": 216,
+      "within": 215,
+      "coverage": 99.5
+    },
+    "Sports": {
+      "n_cells": 36,
+      "within": 36,
+      "coverage": 100.0
+    },
+    "Crypto": {
+      "n_cells": 36,
+      "within": 36,
+      "coverage": 100.0
+    },
+    "Politics": {
+      "n_cells": 36,
+      "within": 35,
+      "coverage": 97.2
+    },
+    "Finance": {
+      "n_cells": 36,
+      "within": 36,
+      "coverage": 100.0
+    },
+    "Weather": {
+      "n_cells": 36,
+      "within": 36,
+      "coverage": 100.0
+    },
+    "Entertainment": {
+      "n_cells": 36,
+      "within": 36,
+      "coverage": 100.0
+    }
+  },
+  "outside_intervals": [
+    {
+      "domain": "Politics",
+      "time_bin": "2d-1w",
+      "size_bin": "Large",
+      "observed": 1.884893,
+      "posterior_predictive_mean": 1.3491251753974316,
+      "lower_95": 0.8384459952320437,
+      "upper_95": 1.853158931746054,
+      "within_95": false
+    }
+  ]
+}
